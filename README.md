@@ -8,8 +8,9 @@ Also, the Cast SDK is limited to Chromium-based browsers.
 ## How To Use
 
 1. Export your Winamp Library XML data to the `data/` directory as `music_db.xml`  by clicking the 'Library' button under your Winamp libraries
-2. Install dependencies using `npm i`
-3. Run with `npm run dev`
-4. Access in your browser at `http://localhost:4050`!
+2. Create a symbolic link to your music directory in `public/` (You will likely also need to modify `SongLoader.ts` as the paths are hard-coded right now)
+3. Install dependencies using `npm i`
+4. Run with `npm run dev`
+5. Access in your browser at `http://localhost:4050`!
 
 If this is something that interests you, feel free to make some pull requests!
